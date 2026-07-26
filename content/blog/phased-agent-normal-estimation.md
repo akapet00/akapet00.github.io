@@ -165,12 +165,12 @@ The largest gains occur on clean data and nonuniform density:
 
 | Condition | RMSE change | Relative reduction | 95% interval for change |
 | --- | ---: | ---: | ---: |
-| None | -3.15° | 25.6% | [-4.39°, -2.06°] |
-| Low noise | -2.43° | 18.9% | [-3.46°, -1.55°] |
-| Medium noise | -0.20° | 1.1% | [-0.64°, 0.14°] |
-| High noise | -0.42° | 1.5% | [-1.01°, 0.04°] |
+| None | -3.15° | 25.6% | [-4.39°, -2.07°] |
+| Low noise | -2.43° | 18.9% | [-3.44°, -1.54°] |
+| Medium noise | -0.20° | 1.1% | [-0.63°, 0.14°] |
+| High noise | -0.42° | 1.5% | [-1.00°, 0.04°] |
 | Stripe density | -2.30° | 16.9% | [-2.99°, -1.64°] |
-| Gradient density | -2.90° | 22.7% | [-3.65°, -2.19°] |
+| Gradient density | -2.90° | 22.7% | [-3.64°, -2.19°] |
 
 The intervals for medium and high noise include zero. Observed gains were largest on clean, stripe-density, and gradient-density conditions; medium- and high-noise gains were small.
 
