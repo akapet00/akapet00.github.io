@@ -2,7 +2,7 @@
 title: "About"
 ---
 
-I'm a senior **researcher** at [Infobip](https://www.infobip.com/), where I spend my days figuring out how people actually interact with AI systems and how to make those conversations better.
+I'm a senior research scientist at [Infobip](https://www.infobip.com/), where I spend my days figuring out how people actually interact with AI systems and how to make those conversations better.
 
 ### What I Actually Do
 
@@ -12,11 +12,11 @@ When you chat with an AI assistant that helps you find what you're looking for o
 - measure whether it's actually helpful,
 - and make sure it's not doing anything weird or unfair.
 
-That's me.
+In Infobip, that someone is me.
 
-So my work pretty much boils down into three areas:
+So my day-to-day work boils down into three broad areas:
 
-- **Conversational recommender systems** — Building chat-based, agentic systems with LLMs as their workhorse that help users find things or make decisions through natural back-and-forth dialogue.
+- **Conversational recommender systems** — Building chat-based, agentic systems with LLMs that help users find things or make decisions through natural back-and-forth conversations.
 
 - **AI evaluation** — Figuring out if these systems actually work. Are they accurate? Reliable? Do they do what we claim they do? How to quantify all of this?
 
@@ -24,11 +24,11 @@ So my work pretty much boils down into three areas:
 
 ### How I Got Here
 
-Right after college, I started in **academia**, researching how electromagnetic fields from phones and antennas interact with the human body. I also taught a ton of courses on wireless systems. This led to earning a PhD in 2023. I developed a faster way to calculate how much RF energy gets absorbed by complex body surfaces.
+Right after college, I started in academia, researching how electromagnetic fields from phones and antennas interact with the human body. I also taught a ton of courses on wireless systems. This led to earning a PhD in 2023. In [my thesis](https://repozitorij.fesb.unist.hr/en/object/fesb:1200), I presented a faster way to calculate how much RF energy gets absorbed by complex body surfaces.
 
-Then I decided to move away from academia. I switched to **retail data science**. I led a team that helped supermarket chains across the Balkans figure out what products to stock, how to price them, and where to put them on shelves. Lots of forecasting, lots of ML engineering, lots of spreadsheets, *lots* of spreadsheets...
+After that, I switched to retail data science. I led an assortment-optimization team that helped supermarket chains across the Balkans figure out what products to stock, how to price them, and where to put them on shelves. Lots of forecasting, lots of ML engineering, lots of spreadsheets, *lots* of spreadsheets...
 
-I realized I missed doing research &mdash; but this time on problems that evolve much more quickly, and where results don’t take years to matter. I wanted to work in a field where ideas move fast, get tested immediately, and are applied at scale. AI seemed perfect: everyone is building, experimenting, and pushing it forward at the same time. That energy and the ability to see research turn into real systems used by real people is what drew me into **AI research**.
+I realized I missed doing research &mdash; but this time on problems that evolve much more quickly, and where results don’t take years to matter. I wanted to work in a field where ideas move fast, get tested immediately, and are applied at scale. AI seemed perfect. Everyone is building something, experimenting consantly, and pushing it forward at the same time. That energy and the ability to see research turn into real systems used by real people is what drew me into this crazy world.
 
 ### Things I Find Interesting
 

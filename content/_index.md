@@ -3,10 +3,10 @@ title: "Ante Kapetanovic"
 
 experience:
   - years: "2023 – now"
-    title: "Research Scientist"
+    title: "Senior Research Scientist"
     org: "Infobip"
     org_url: "https://www.infobip.com/"
-    desc: "Conversational, trustworthy and edge AI"
+    desc: "Conversational, trustworthy and agentic AI"
   - years: "2022 – 2023"
     title: "Data Scientist"
     org: "mStart"
@@ -19,8 +19,8 @@ experience:
     desc: "Research in human exposure to radio-frequency electromagnetic fields"
 ---
 
-Hi, I'm Ante. I work as a researcher in AI focused on conversational experience at [Infobip](https://www.infobip.com/).
+I'm a researcher at [Infobip](https://www.infobip.com/), where I focus on conversational AI.
 
-Before my current role, I worked as a data scientist in the retail industry.
+Before that, I worked as a data scientist in retail.
 
-A lifetime ago, I did research in computational electromagnetics studying the effects of radio waves on human skin.
+A lifetime ago, I worked in computational electromagnetics, studying how radio waves affect human skin.
