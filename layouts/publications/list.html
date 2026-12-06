@@ -5,7 +5,7 @@
     {{ .Content }}
   </div>
 
-  {{ $pubs := site.Data.publications }}
+  {{ $pubs := hugo.Data.publications }}
   {{ if $pubs }}
     {{ range $pubs }}
     <div class="publication fade-in">

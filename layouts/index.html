@@ -68,7 +68,7 @@
   {{ end }}
 
   {{/* Selected Publications */}}
-  {{ $pubs := site.Data.publications }}
+  {{ $pubs := hugo.Data.publications }}
   {{ if $pubs }}
   {{ $pubs = $pubs | first 3 }}
   <section class="home-section fade-in">

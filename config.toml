@@ -1,5 +1,5 @@
 baseURL = "https://antekapetanovic.com/"
-languageCode = "en-us"
+locale = "en-US"
 title = "Ante Kapetanovic"
 
 [taxonomies]
