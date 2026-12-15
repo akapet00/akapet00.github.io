@@ -1,7 +1,7 @@
 ---
 title: "Why does AI writing feel so boring?"
 date: 2026-12-14
-draft: true
+draft: false
 categories: ["AI Research"]
 tags: ["LLM", "Writing", "Post-Training"]
 description: "Why polished AI prose can feel predictable, even when there's nothing wrong with any one sentence."
@@ -45,7 +45,7 @@ This is not exactly how post-training of language models works, but the importan
 
 On that note, [Zhang et al.](https://proceedings.mlr.press/v306/zhang26hy.html) found that annotators prefer text that feels familiar: in the preference datasets they studied, the more typical answer tended to win. That means that more often than not even a single reader drifts toward the "safer" choice. They managed to obtain more varied writing without retraining the models, simply by asking for several different answers and a probability for each instead of a single answer.
 
-Put the above two together and you get the writing I described at the beginning. At every step, the model picks everything: the turn, the framing and the phrase that most readers would find acceptable. Each choice is always ordinary on its own. But there's no way a human would make the ordinary choice every single time with such consistency. AI-generated text is different from how people actually write, maybe even better by some objective measures, but always in the same predictable way. Across all the text it was pretrained on, everything that made one writer different from another simply got averaged out.
+Put the above two together and you get the writing I described at the beginning. At every step, the model picks everything: the turn, the framing and the phrase that most readers would find acceptable. Each choice is always ordinary on its own. But there's no way a human would make the ordinary choice every single time with such consistency. AI-generated text is different from how people actually write, maybe even better by some objective measures, but always in the same predictable way. Everything that made one writer different from another simply got averaged out in post-training.
 
 And that answers the question I asked at the start: what makes *good* writing *good*? Choices that some readers will love and others simply won't. It's subjective choice. And averaging removes exactly those choices.
 
