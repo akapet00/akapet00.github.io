@@ -19,7 +19,7 @@ The weirdest thing is that AI writing itself usually isn't even bad. It is somet
 Let's start simple. In the plot below, the horizontal axis represents some writing trait, e.g., how direct a piece of text is, and the vertical axis represents its quality score. All seven scores are made up, and we'll treat all scores below 4 as bad. A language model obviously doesn't fit a straight line, but a line shows the one thing I care about: the *average* score for each value of the trait.
 
 <figure class="article-figure">
-  <img class="wide-figure" src="/images/blog/why-ai-writing-feels-average/least-squares-fit.svg" alt="Seven synthetic scores, a dashed line fitted to all of them, a teal line fitted after excluding the two low scores, and a red marker on the highest score, 10 at x equals 4, above both lines.">
+  <img class="wide-figure" src="/images/blog/why-does-ai-writing-feel-so-boring/least-squares-fit.svg" alt="Seven synthetic scores, a dashed line fitted to all of them, a teal line fitted after excluding the two low scores, and a red marker on the highest score, 10 at x equals 4, above both lines.">
   <figcaption><strong>Figure 1.</strong> Each point represents a value of the writing trait with some made-up quality score. The dashed line is the least-squares fit to all seven points. The solid line is fitted only to scores of 4 or higher (hollow circles mark the two bad scores that were filtered out). The red marker shows the highest score at <var>x</var> = 4 and <var>y</var> = 10. Both fits include that point in the training data, but at <var>x</var> = 4 the dashed line predicts about <var>y</var> = 5.1 and the solid line predicts 6.2.</figcaption>
 </figure>
 
